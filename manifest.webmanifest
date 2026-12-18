@@ -1,6 +1,6 @@
 {
-  "name": "United Docs Processor - Development",
-  "short_name": "Cbus Docs Dev",
+  "name": "United Docs Processor",
+  "short_name": "Cbus Docs",
   "id": "./",
   "start_url": "./",
   "scope": "./",

@@ -1,5 +1,5 @@
 {
-  "release": "cbus-dev-20261218-2",
+  "release": "cbus-pwa-20261218-1",
   "assets": [
     {
       "path": "app.js",
@@ -158,18 +158,18 @@
     },
     {
       "path": "index.html",
-      "size": 14219,
-      "sha": "1556553e538b372c34a6feff752ddb05836c52b4"
+      "size": 14167,
+      "sha": "393ad61cb650b80db2a9af73142ea2b1b16df101"
     },
     {
       "path": "manifest.webmanifest",
-      "size": 359,
-      "sha": "004b9310ad81d7b5b1acba5df48ee504431f91d8"
+      "size": 342,
+      "sha": "c314a46e8f348c6ba64177131342b12c7203bc54"
     },
     {
       "path": "offline.js",
-      "size": 3964,
-      "sha": "77f0522de67548cc460ecc446242c916c00eb527"
+      "size": 3907,
+      "sha": "f124dbce817cf49ee8a6e1c8cf7aec5c5cdc7286"
     },
     {
       "path": "pdf-lib.min.js",
