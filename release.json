@@ -1,10 +1,10 @@
 {
-  "release": "cbus-dev-20261218-1",
+  "release": "cbus-dev-20261218-2",
   "assets": [
     {
       "path": "app.js",
-      "size": 75136,
-      "sha": "42d5fe07232b96e45eec992f7c83bc96241a45c3"
+      "size": 76239,
+      "sha": "aa9f5b65f2836f69fc681c67983f486079012c62"
     },
     {
       "path": "forms/App-Increase-Cover-Living-Events.pdf",
@@ -159,7 +159,7 @@
     {
       "path": "index.html",
       "size": 14219,
-      "sha": "eab884ff2d4fd85b83b55783e37ae1638fe0884b"
+      "sha": "1556553e538b372c34a6feff752ddb05836c52b4"
     },
     {
       "path": "manifest.webmanifest",

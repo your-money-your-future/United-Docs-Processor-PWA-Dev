@@ -1460,6 +1460,26 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
 
                 const fields = form.getFields();
 
+                // The Combine template contains text widgets with inverted rectangle
+                // coordinates. Normalize the bounds before pdf-lib generates appearances,
+                // preserving the original placement and all existing field mappings.
+                if (formFileName === 'Combine-Form.pdf') {
+                    for (const field of fields) {
+                        if (!(field instanceof PDFLib.PDFTextField)) continue;
+                        for (const widget of field.acroField.getWidgets()) {
+                            const r = widget.getRectangle();
+                            if (r.width < 0 || r.height < 0) {
+                                widget.setRectangle({
+                                    x: Math.min(r.x, r.x + r.width),
+                                    y: Math.min(r.y, r.y + r.height),
+                                    width: Math.abs(r.width),
+                                    height: Math.abs(r.height)
+                                });
+                            }
+                        }
+                    }
+                }
+
                 const activeMap = formSpecificMaps[formFileName] || {};
                 const activeMapClean = {};
                 for (const key in activeMap) {
