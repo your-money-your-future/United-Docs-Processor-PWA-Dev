@@ -471,6 +471,7 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
                 return alert("Please select at least one form to generate.");
             }
 
+            const getTemplateForBatch = window.unitedGetTemplateForBatch();
             const transferFunds = readTransferFundDetails();
 
             // Retrieve and prepare form variables
@@ -1439,9 +1440,9 @@ const BASE_DATA_URL = "./forms/"; // Same-origin only: blocked from arbitrary ex
 
             for (const item of selected) {
                 const formFileName = item.value;
-                status.innerText = `📡 Downloading clean template: ${formFileName}...`;
+                status.innerText = `Preparing clean template: ${formFileName}...`;
 
-                const pdfResponse = await fetch(`${BASE_DATA_URL}${formFileName}`);
+                const pdfResponse = await getTemplateForBatch(formFileName);
                 if (!pdfResponse.ok) {
                     throw new Error("Could not download template.");
                 }

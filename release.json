@@ -1,0 +1,190 @@
+{
+  "release": "cbus-dev-20261218-1",
+  "assets": [
+    {
+      "path": "app.js",
+      "size": 75136,
+      "sha": "42d5fe07232b96e45eec992f7c83bc96241a45c3"
+    },
+    {
+      "path": "forms/App-Increase-Cover-Living-Events.pdf",
+      "size": 418497,
+      "sha": "bc372e028bad75a54118da66381c02c77ee3f747"
+    },
+    {
+      "path": "forms/Application-Apply-IP-Cover-Industry.pdf",
+      "size": 206059,
+      "sha": "a53a6b55e8a5fda85decdb8b690000c6c11b0c64"
+    },
+    {
+      "path": "forms/Application-to-Transfer-Existing-Insurance-cover-transfer-form.pdf",
+      "size": 248659,
+      "sha": "172c8359327ec1411c11735a295c3ef3c366a93f"
+    },
+    {
+      "path": "forms/Binding-Death-Benefit-Nomination-Form.pdf",
+      "size": 714349,
+      "sha": "c7c0840a36a7194ba774f8a97a6ed9b38013f6e5"
+    },
+    {
+      "path": "forms/Cbus-how-to-claim-tax-deduction-super-contributions.pdf",
+      "size": 158915,
+      "sha": "a98c898d5483bcf1a627e45c524f5087009c0f84"
+    },
+    {
+      "path": "forms/cbus-super-income-stream-join-form.pdf",
+      "size": 209107,
+      "sha": "544be1a1ed1bb28d614223090c1d5cd67e8bba20"
+    },
+    {
+      "path": "forms/Cbus-TPD-Payment-Form.pdf",
+      "size": 189347,
+      "sha": "2d09274d93a815b0fee213064216ae1163bae854"
+    },
+    {
+      "path": "forms/Change-Details-Form.pdf",
+      "size": 553926,
+      "sha": "cb0ac13b02e36cb98cc63afbd41ebf2a4795f784"
+    },
+    {
+      "path": "forms/Change-Income-Stream-Details-Form.pdf",
+      "size": 198961,
+      "sha": "65361f20700d8addda116921a1acee6935d7c2b3"
+    },
+    {
+      "path": "forms/Change-Insurance-Form-Industry-Super.pdf",
+      "size": 4892405,
+      "sha": "332c9795e75198b483ecb0b7fc467870123dea27"
+    },
+    {
+      "path": "forms/Change-Occupation-Form.pdf",
+      "size": 556134,
+      "sha": "0fc70668730aec074aca903ee5ae71edcb15f145"
+    },
+    {
+      "path": "forms/Combine-Form.pdf",
+      "size": 495451,
+      "sha": "e9e0fba2087db71a842da456dbc55c637c47220f"
+    },
+    {
+      "path": "forms/Compassionate-Grounds-form.pdf",
+      "size": 186986,
+      "sha": "280b12f8adb36c49c4770623fa1df5acc43973e3"
+    },
+    {
+      "path": "forms/corporate-super-set-up.pdf",
+      "size": 177596,
+      "sha": "a4d97f68f64b1624d1d849735216a33db526f0dd"
+    },
+    {
+      "path": "forms/financial-hardship.pdf",
+      "size": 501141,
+      "sha": "bab957fda3484cad7955fc54b051b003ed821b24"
+    },
+    {
+      "path": "forms/fr-sis-pds.pdf",
+      "size": 1901418,
+      "sha": "cfb0db5624abc4ed146f1c64547a6a966d98f698"
+    },
+    {
+      "path": "forms/General-Statutory-Declaration.pdf",
+      "size": 220426,
+      "sha": "8759df9524c226579e533261b1b2f3eb558c4663"
+    },
+    {
+      "path": "forms/Green-ID-form.pdf",
+      "size": 147141,
+      "sha": "2ac74d5e8758acd651d5ccc72fb40beeb49340ac"
+    },
+    {
+      "path": "forms/I-want-my-super-paid-into-Cbus.pdf",
+      "size": 352735,
+      "sha": "ea3dec79cbd05744b4e70462904812f93f57d763"
+    },
+    {
+      "path": "forms/join-industry-form.pdf",
+      "size": 309704,
+      "sha": "0bc70a1287be934815e75c1eee7f7823567dab3c"
+    },
+    {
+      "path": "forms/join-sole-trader.pdf",
+      "size": 178886,
+      "sha": "19cd420663b7f8028bf3369a0af3860b2faf35de"
+    },
+    {
+      "path": "forms/Kiwi-Saver-Form.pdf",
+      "size": 368548,
+      "sha": "a48efd773f99f06b2c8d05bacba64019489f1cd7"
+    },
+    {
+      "path": "forms/Salary-Sacrifice-Form.pdf",
+      "size": 396312,
+      "sha": "abbe74823b8bdba86251b79dcfddde689fb31afe"
+    },
+    {
+      "path": "forms/SIS-Binding-Death-Nomination-Form.pdf",
+      "size": 1151214,
+      "sha": "59b3a9fc046a65ccf1220fd459b89ef6121324b9"
+    },
+    {
+      "path": "forms/SIS-Switching-Form.pdf",
+      "size": 295346,
+      "sha": "5f5ccea7296912c0630abddf477d9554b5a6bfc5"
+    },
+    {
+      "path": "forms/SIS-Withdrawal-Form.pdf",
+      "size": 407940,
+      "sha": "15690ef70e1381024872520dccd9992d926a21fc"
+    },
+    {
+      "path": "forms/STAFF-Binding-Death-Nomination-Form.pdf",
+      "size": 296601,
+      "sha": "ed75335afc22d12d3955a4254a0153b3fc725ccf"
+    },
+    {
+      "path": "forms/super-withdrawal-form.pdf",
+      "size": 620036,
+      "sha": "63bc9075145ca270351ec28cb1d44927efc24452"
+    },
+    {
+      "path": "forms/Third-Party-Authority-Form.pdf",
+      "size": 475405,
+      "sha": "360b701d71524eb0b45eeac00b0fb9c757595b5e"
+    },
+    {
+      "path": "forms/ttr-sis-pds.pdf",
+      "size": 1239812,
+      "sha": "472111b7ad102adc6a0d6fa6b2a088ad7a280a77"
+    },
+    {
+      "path": "index.html",
+      "size": 14219,
+      "sha": "eab884ff2d4fd85b83b55783e37ae1638fe0884b"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size": 359,
+      "sha": "004b9310ad81d7b5b1acba5df48ee504431f91d8"
+    },
+    {
+      "path": "offline.js",
+      "size": 3964,
+      "sha": "77f0522de67548cc460ecc446242c916c00eb527"
+    },
+    {
+      "path": "pdf-lib.min.js",
+      "size": 525099,
+      "sha": "edb12c72cdaa11b608eb5967cf1531892b7f3b31"
+    },
+    {
+      "path": "pwa-icon.svg",
+      "size": 422,
+      "sha": "48830c16b7fb50f5f55f5a35b8414312921b1f6f"
+    },
+    {
+      "path": "styles.css",
+      "size": 6348,
+      "sha": "e0b9a1b3d9b8c65c96a014b68953aeb049f95877"
+    }
+  ]
+}
